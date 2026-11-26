@@ -1,4 +1,5 @@
-# Ignored files
-sessions/*
-!sessions/.gitkeep
+versi_java/bin/
+*.class
+versi_php/sessions/*
+!versi_php/sessions/.gitkeep
 *.sqlite-journal
